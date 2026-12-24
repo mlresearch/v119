@@ -16,7 +16,7 @@ abstract: The reliability of machine learning systems critically assumes that th
   with a potential unmeasured variable (i.e. an underweight patient with heart disease
   may be a smoker), reducing the problem to a covariate shift problem. We then introduce
   a new distributionally robust optimization objective over unmeasured variables (UV-DRO)
-  to control the worst-case loss over possible test- time shifts. Empirically, we
+  to control the worst-case loss over possible test-time shifts. Empirically, we
   show improvements of 5–10% on a digit recognition task confounded by rotation, and
   1.5–5% on the task of analyzing NYPD Police Stops confounded by location.
 layout: inproceedings
