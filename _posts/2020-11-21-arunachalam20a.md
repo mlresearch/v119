@@ -6,7 +6,7 @@ pdf: http://proceedings.mlr.press/v119/arunachalam20a/arunachalam20a.pdf
 url: http://proceedings.mlr.press/v119/arunachalam20a.html
 abstract: Boosting is a technique that boosts a weak and inaccurate machine learning
   algorithm into a strong accurate learning algorithm. The AdaBoost algorithm by Freund
-  and Schapire (for which they were awarded the G{ö}del prize in 2003) is one of the
+  and Schapire (for which they were awarded the Gödel prize in 2003) is one of the
   widely used boosting algorithms, with many applications in theory and practice.
   Suppose we have a gamma-weak learner for a Boolean concept class C that takes time
   R(C), then the time complexity of AdaBoost scales as VC(C)poly(R(C), 1/gamma), where
